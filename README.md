@@ -13,7 +13,7 @@ Brandrails turns the design decisions already in your codebase into one `tokens.
 
 ## What it does
 
-1. **Reads** tokens from Tailwind v4 `@theme`, CSS custom properties (including shadcn/ui themes such as `--primary: 221 83% 53%`), SCSS variables and maps, and Angular (`angular.json` styles, Angular Material 3 themes). It tells you what it left out: dark-theme overrides and page-scoped palettes outside `:root`.
+1. **Reads** tokens from Tailwind v4 `@theme`, CSS custom properties on `:root`, `html`, `body` or a `body.color-<name>` theme class (including shadcn/ui themes such as `--primary: 221 83% 53%`), SCSS variables and maps, and Angular (`angular.json` styles, Angular Material 3 themes). It tells you what it left out: dark-theme overrides and page-scoped palettes outside the base theme.
 2. **Writes** one DTCG `tokens.json` as the single source of truth.
 3. **Generates** rules for:
    - `AGENTS.md` (design section) and `CLAUDE.md` (imports `@AGENTS.md`)

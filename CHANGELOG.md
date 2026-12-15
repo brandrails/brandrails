@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+### Added
+
+- Colour themes set as a class on `<body>`: `generate --from` reads custom properties from `body`, `body.color-<name>-default` and `body.color-<name>` on top of `:root` and `html`, the way the browser applies them. With several themes it reads the `-default` one (or the first) and notes the others; `body.color-<name>-dark` counts as a dark override.
+- Selector lists such as `:root, body { … }` are read when every selector in them is part of the base theme.
+
 ## 0.5.0 (2026-11-26)
 
 ### Added
